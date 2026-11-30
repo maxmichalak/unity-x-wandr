@@ -816,7 +816,7 @@ def start_server():
                 out = model.rollout(
                     init_state_dict,
                     goal,
-                    n_steps=motion_duration * 30,  # 240 frames
+                    n_steps=motion_duration * 30, 
                     return_smpl_joints=True,
                     angle_format='aa'  # Use axis-angle representation
                 )
@@ -826,7 +826,7 @@ def start_server():
 
                 ###Optional: render motion locally (commented out for speed)
                 # C.update_conf({
-                #     "playback_fps": 60,
+                #     "playback_fps": 30,
                 #     "auto_set_floor": True,
                 #     "z_up": True,
                 #     "smplx_models": "data/body_models"
