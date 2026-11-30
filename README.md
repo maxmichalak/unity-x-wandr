@@ -83,7 +83,7 @@ Both processes currently use the loopback address `127.0.0.1` and port `5005`. I
 
 The server saves an `.npz` motion file for **every** click. Keep the `# Save generated motion for analysis/debugging` block enabled. It is separate from the optional video rendering block headed `# Optional: render motion locally`. The video block, including `HeadlessRenderer()` and `render_motion(...)`, is already commented out in the supplied script.
 
-To make several mouse clicks in one session, leave the **video rendering block commented out**. If you previously enabled video rendering, comment it out again for repeated-click use. Keep `model.rollout(...)`, the `.npz` save block and `send_motion_to_unity(conn, out_model)` enabled. A future `argparse` option could switch video rendering on or off without editing the script; no such option is implemented yet.
+To make several mouse clicks in one session, leave the **video rendering block commented out**. If you previously enabled video rendering, comment it out again for repeated-click use. Keep `model.rollout(...)`, the `.npz` save block and `send_motion_to_unity(conn, out_model)` enabled. The npz files can be rendered through `mouse_click_output/render_all.py`.  
 
 ## Initial pose source
 
